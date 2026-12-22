@@ -1,0 +1,318 @@
+{
+  "profile": {
+    "name": "何文玥",
+    "monogram": "何",
+    "city": "重庆",
+    "eyebrow": "2026 作品集",
+    "roles": [
+      "平面设计",
+      "剪辑",
+      "新媒体",
+      "运营"
+    ],
+    "description": "致力于用逻辑和工具给世界加点可爱的滤镜",
+    "email": "2665785853@qq.com",
+    "copyright": "© 2026 何文玥",
+    "marqueeText": "构筑未来 • ",
+    "availability": "可接新项目",
+    "loadingWords": [
+      "设计",
+      "创造",
+      "灵感"
+    ],
+    "navHome": "首页",
+    "navWork": "作品",
+    "navResume": "履历",
+    "navSayHi": "打个招呼"
+  },
+  "projects": [
+    {
+      "title": "护肤品",
+      "category": "平面设计",
+      "year": "2025",
+      "image": "localfile:ad870335-cf06-4de4-b043-6522847e768e",
+      "description": "以极简留白勾勒兰蔻优雅，于光影交错间定格法式美学",
+      "media": [
+        {
+          "type": "image",
+          "url": "localfile:ad870335-cf06-4de4-b043-6522847e768e",
+          "label": "汽车律动"
+        }
+      ]
+    },
+    {
+      "title": "月饼 商品详情页",
+      "category": "平面设计",
+      "year": "2024",
+      "image": "localfile:9745e975-2f69-4ae7-9637-f8ebd33f2269",
+      "description": "来吃个月饼吧(●'◡'●)",
+      "media": [
+        {
+          "type": "image",
+          "url": "localfile:5443e26b-8534-403e-b079-b044748abc14",
+          "label": "月饼.png"
+        }
+      ]
+    },
+    {
+      "title": "核销券与logo",
+      "category": "编辑设计 · 场票",
+      "year": "2025",
+      "image": "localfile:08e69d1e-553a-4a44-bac1-bb3dffa20561",
+      "description": "为“我的篮球”社区篮球设计场票等",
+      "media": [
+        {
+          "type": "image",
+          "url": "localfile:d9cc0d74-2da9-4a13-ab11-5f1025154c8a",
+          "label": "1月券.png"
+        },
+        {
+          "type": "image",
+          "url": "localfile:b6f74c55-e914-445d-8249-8cc9de8aa4b6",
+          "label": "我的篮球.png"
+        }
+      ]
+    },
+    {
+      "title": "淞沪会战",
+      "category": "标题",
+      "year": "2026",
+      "image": "localfile:5dbef919-204b-4beb-ac42-ac602aa76b68",
+      "description": "为ppt制作的标题",
+      "media": [
+        {
+          "type": "image",
+          "url": "localfile:5dbef919-204b-4beb-ac42-ac602aa76b68",
+          "label": "品牌识别"
+        }
+      ]
+    }
+  ],
+  "journalEntries": [
+    {
+      "title": "交互里安静的匠心",
+      "excerpt": "那些让界面显得理所当然、而非堆砌而成的微小细节。",
+      "readTime": "6 分钟阅读",
+      "date": "2026年1月12日",
+      "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=400&q=85"
+    },
+    {
+      "title": "为动的时代而设计",
+      "excerpt": "把动效当作叙事语言，而不是装饰：一份关于有意义转场的笔记。",
+      "readTime": "8 分钟阅读",
+      "date": "2025年12月4日",
+      "image": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=400&q=85"
+    },
+    {
+      "title": "关于数字克制",
+      "excerpt": "为什么删掉一个元素，往往比再加一个更能说明问题。",
+      "readTime": "4 分钟阅读",
+      "date": "2025年10月21日",
+      "image": "https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=400&q=85"
+    },
+    {
+      "title": "有温度的设计系统",
+      "excerpt": "在规范与个性之间，让系统既高效又保留人的表达。",
+      "readTime": "7 分钟阅读",
+      "date": "2025年9月8日",
+      "image": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=400&q=85"
+    }
+  ],
+  "skills": [
+    {
+      "name": "UI 与平面设计",
+      "tools": "即时设计 、ps、SAI工具",
+      "detail": "界面与原型交付",
+      "level": "熟练"
+    },
+    {
+      "name": "视频剪辑与动效",
+      "tools": "pr、剪映",
+      "detail": "内容影像制作",
+      "level": "熟练"
+    },
+    {
+      "name": "新媒体与运营",
+      "tools": "选题策划 · 社媒物料 · 活动节奏与数据复盘",
+      "detail": "office办公软件",
+      "level": "熟练"
+    }
+  ],
+  "certificates": [
+    {
+      "title": "二手车经纪人"
+    },
+    {
+      "title": "1+x技能证书"
+    },
+    {
+      "title": "互联网营销师"
+    }
+  ],
+  "awards": [
+    {
+      "title": "2022“畅享杯”全国商业技能大赛——跨境电子商务三等奖"
+    },
+    {
+      "title": "2022全国大学生人力资源管理市级三等奖"
+    },
+    {
+      "title": "第九届中国国际“互联网+”大学生创新创业大赛市级铜奖"
+    },
+    {
+      "title": "2024“一带一路”电子商务数据运营分析赛二等奖"
+    },
+    {
+      "title": "2024“公共服务管理”大类“人力资源服务”市级三等奖"
+    }
+  ],
+  "explorations": [
+    {
+      "title": "血源诅咒",
+      "tag": "习作 01",
+      "image": "localfile:1ca238a5-bf4c-48fb-adfc-15c13e3ce45b",
+      "media": [
+        {
+          "type": "link",
+          "url": "localfile:10845823-4651-4fc6-b33d-98e18c2e44e2",
+          "label": "https://www.bilibili.com/video/BV1JHUCzZEg2/?spm_id_from=333.1387.upload.video_card.click"
+        }
+      ]
+    },
+    {
+      "title": "运动鞋广告",
+      "tag": "习作 02",
+      "image": "localfile:6efd6fda-a9cc-4a48-b2cd-f2dc4408c86e",
+      "media": [
+        {
+          "type": "link",
+          "url": "localfile:a49a6b89-622a-4cd6-96ba-b6b19744f6d5",
+          "label": "https://www.bilibili.com/video/BV1znUCztEqK/?spm_id_from=333.1387.upload.video_card.click"
+        }
+      ]
+    },
+    {
+      "title": "七老板切片",
+      "tag": "习作 03",
+      "image": "localfile:7bec4974-e283-45d2-af14-1516b40cfa6b",
+      "media": [
+        {
+          "type": "link",
+          "url": "localfile:7f64d6bf-4a9f-4afe-be52-8ab775d103a0",
+          "label": "https://www.bilibili.com/video/BV16EUCzfE7g/?spm_id_from=333.1387.upload.video_card.click"
+        }
+      ]
+    },
+    {
+      "title": "唱见商单",
+      "tag": "习作 04",
+      "image": "localfile:2ee75bda-13de-4f07-9271-424ef3a9befd",
+      "media": [
+        {
+          "type": "link",
+          "url": "localfile:cc540b58-fbba-41e3-92e0-0d88a4912644",
+          "label": "https://www.bilibili.com/video/BV16EUCzfEHV/?spm_id_from=333.1387.upload.video_card.click"
+        }
+      ]
+    },
+    {
+      "title": "剪着玩",
+      "tag": "习作 05",
+      "image": "localfile:de324784-f05d-42d0-8e71-e8d15c7f0650",
+      "media": [
+        {
+          "type": "link",
+          "url": "localfile:fa273fa1-fa52-4cc9-9a3f-bc946723bede",
+          "label": "https://www.bilibili.com/video/BV16EUCzfEwG/?spm_id_from=333.1387.upload.video_card.click"
+        }
+      ]
+    },
+    {
+      "title": "ui设计",
+      "tag": "习作 06",
+      "image": "localfile:e4e34d6f-0857-40ab-8dd5-f15e6ed09040",
+      "media": [
+        {
+          "type": "link",
+          "url": "https://js.design/f/NpIfAo?p=bAXofkSq2L&mode=design",
+          "label": ""
+        }
+      ]
+    },
+    {
+      "title": "ppt（提取码XEFn）",
+      "tag": "习作07",
+      "image": "localfile:3a893cef-9c25-4aec-83c5-89fc2339c450",
+      "media": [
+        {
+          "type": "link",
+          "url": "localfile:71ca563a-74c2-404e-84b7-1e1462513b4d",
+          "label": "https://pan.quark.cn/s/b8d5b6729176"
+        }
+      ]
+    },
+    {
+      "title": "明星卡点向（给朋友剪的）",
+      "tag": "习作08",
+      "image": "localfile:4404f030-543e-46e0-8813-c3be88ccef88",
+      "media": [
+        {
+          "type": "link",
+          "url": "localfile:e4a7ff95-72c2-4255-ad3f-3b9e083577d5",
+          "label": "https://www.bilibili.com/video/BV167UCz8EUq/?spm_id_from=333.1387.upload.video_card.click"
+        }
+      ]
+    }
+  ],
+  "stats": [
+    {
+      "value": "2+",
+      "label": "复合背景"
+    },
+    {
+      "value": "30+",
+      "label": "个视觉设计与剪辑作品"
+    },
+    {
+      "value": "100%",
+      "label": "对内容创作的热爱与专注"
+    }
+  ],
+  "experience": [
+    {
+      "period": "2025 — 至今",
+      "role": "本科",
+      "place": "重庆人文科技学院",
+      "detail": "主修金融工程专业，在跨专业学习中培养了严谨的数据分析与逻辑推演能力。不仅掌握了金融市场的底层逻辑，更将数据思维应用于互联网运营与新媒体营销中。目前正处于大四毕业阶段，致力于将理性的数据洞察力与感性的视觉内容创作相结合，探索数字营销的新可能。"
+    },
+    {
+      "period": "2022 — 2025",
+      "role": "大专",
+      "place": "重庆工业职业技术学院",
+      "detail": "主修电子商务专业，系统学习了电商运营、网络营销与视觉设计等核心课程，建立了扎实的电商底层逻辑。在校期间注重理论与实践结合，熟练掌握了图文排版、基础剪辑及用户沟通技巧，培养了对新媒体内容生态与视觉传达的敏锐度。这段经历不仅让我具备了从前端视觉呈现到后端用户维护的全链路思维，更为我后续从事内容创作、剪辑后期以及新媒体运营打下了坚实的实战基础。"
+    },
+    {
+      "period": "2024.11 - 2025.8",
+      "role": "服务员",
+      "place": "三样子解放碑店",
+      "detail": "负责门店一线接待与产品交付，深度参与高颜值、低卡甜品的线下运营。在快节奏服务中，敏锐捕捉年轻消费群体的打卡偏好与产品卖点，协助维护门店复古文艺的视觉氛围。这段经历极大提升了对线下实体流量转化的认知，将服务体验与视觉审美相结合，为后续开展新媒体内容创作与营销运营积累了真实的用户洞察。"
+    },
+    {
+      "period": "2024.4 - 2024.10",
+      "role": "售后客服",
+      "place": "阿里巴巴",
+      "detail": "负责阿里平台售后客诉处理与订单异常跟进，熟练运用电商后台系统。具备极强的用户同理心与突发问题解决能力，善于从海量售后数据中总结用户痛点。这段经历极大提升了我的跨部门沟通效率与抗压能力，让我能更精准地把握用户需求，为后续从事互联网运营与内容创作提供了宝贵的实战经验。"
+    }
+  ],
+  "socials": [
+    {
+      "label": "微信",
+      "href": "18883521512"
+    },
+    {
+      "label": "QQ",
+      "href": "2665785853"
+    }
+  ],
+  "videoUrl": ""
+}
