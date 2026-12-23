@@ -20,6 +20,29 @@
     <link rel="stylesheet" crossorigin href="./assets/index-DNLSpWiV.css">
   </head>
   <body>
+    <!-- 顶部提示横幅的 HTML 结构 -->
+<div class="top-tips">💡 提示：若遇到视频链接打不开，请复制 video/ 后面的字串，粘贴到 Bilibili 搜索框中查看。</div>
+
+<!-- 顶部提示横幅的 CSS 样式 -->
+<style>
+  .top-tips {
+    background-color: #fff3cd; /* 淡黄色背景 */
+    color: #856404; /* 深黄色文字 */
+    text-align: center; /* 文字居中 */
+    padding: 10px; /* 上下留点空隙 */
+    font-size: 14px; /* 小字 */
+    position: fixed; /* 固定在顶部 */
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 9999; /* 保证在最上层 */
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1); /* 加个淡淡的阴影更好看 */
+  }
+  /* 给网页主体内容留出顶部空间，防止被横幅挡住 */
+  body {
+    padding-top: 40px; 
+  }
+</style>
     <div id="root"></div>
     <!-- 底部声明区域 -->
 <footer style="text-align: center; padding: 20px; font-size: 12px; color: #888; margin-top: 40px; line-height: 1.6;">
