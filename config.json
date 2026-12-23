@@ -175,7 +175,7 @@
         {
           "type": "link",
           "url": "localfile:10845823-4651-4fc6-b33d-98e18c2e44e2",
-          "label": "https://www.bilibili.com/video/BV1JHUCzZEg2/?spm_id_from=333.1387.upload.video_card.click"
+          "label": "https://www.bilibili.com/video/BV1JHUCzZEg2/"
         }
       ]
     },
@@ -187,7 +187,7 @@
         {
           "type": "link",
           "url": "localfile:a49a6b89-622a-4cd6-96ba-b6b19744f6d5",
-          "label": "https://www.bilibili.com/video/BV1znUCztEqK/?spm_id_from=333.1387.upload.video_card.click"
+          "label": "https://www.bilibili.com/video/BV1znUCztEqK/"
         }
       ]
     },
@@ -198,8 +198,8 @@
       "media": [
         {
           "type": "link",
-          "url": "localfile:7f64d6bf-4a9f-4afe-be52-8ab775d103a0",
-          "label": "https://www.bilibili.com/video/BV16EUCzfE7g/?spm_id_from=333.1387.upload.video_card.click"
+          "url": "https://www.bilibili.com/video/BV16EUCzfE7g/",
+          "label": "https://www.bilibili.com/video/BV16EUCzfE7g/"
         }
       ]
     },
@@ -211,7 +211,7 @@
         {
           "type": "link",
           "url": "localfile:cc540b58-fbba-41e3-92e0-0d88a4912644",
-          "label": "https://www.bilibili.com/video/BV16EUCzfEHV/?spm_id_from=333.1387.upload.video_card.click"
+          "label": "https://www.bilibili.com/video/BV16EUCzfEHV/"
         }
       ]
     },
@@ -223,7 +223,7 @@
         {
           "type": "link",
           "url": "localfile:fa273fa1-fa52-4cc9-9a3f-bc946723bede",
-          "label": "https://www.bilibili.com/video/BV16EUCzfEwG/?spm_id_from=333.1387.upload.video_card.click"
+          "label": "https://www.bilibili.com/video/BV16EUCzfEwG/"
         }
       ]
     },
@@ -259,7 +259,7 @@
         {
           "type": "link",
           "url": "localfile:e4a7ff95-72c2-4255-ad3f-3b9e083577d5",
-          "label": "https://www.bilibili.com/video/BV167UCz8EUq/?spm_id_from=333.1387.upload.video_card.click"
+          "label": "https://www.bilibili.com/video/BV167UCz8EUq/"
         }
       ]
     }
